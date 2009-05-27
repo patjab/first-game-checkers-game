@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.params=parent
+comment0.target=Dimension\ preferredLayoutSize(Container)
+comment1.params=parent
+comment1.target=Dimension\ minimumLayoutSize(Container)
+comment2.params=parent
+comment2.target=void\ layoutContainer(Container)
+comment3.params=name\ comp
+comment3.target=void\ addLayoutComponent(String,\ Component)
+comment4.params=comp
+comment4.target=void\ removeLayoutComponent(Component)
+numComments=5

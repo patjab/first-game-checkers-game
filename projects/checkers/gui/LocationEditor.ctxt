@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=LocationEditor()
+comment1.target=Object\ getValue()
+comment2.params=newValue
+comment2.target=void\ setValue(Object)
+comment3.target=boolean\ supportsCustomEditor()
+comment4.target=Component\ getCustomEditor()
+numComments=5

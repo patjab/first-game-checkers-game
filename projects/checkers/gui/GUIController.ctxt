@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.params=parent\ disp\ displayMap\ res
+comment0.target=GUIController(WorldFrame<T>,\ GridPanel,\ DisplayMap,\ ResourceBundle)
+comment0.text=\nCreates\ a\ new\ controller\ tied\ to\ the\ specified\ display\ and\ gui\nframe.\n@param\ parent\ the\ frame\ for\ the\ world\ window\n@param\ disp\ the\ panel\ that\ displays\ the\ grid\n@param\ displayMap\ the\ map\ for\ occupant\ displays\n@param\ res\ the\ resource\ bundle\ for\ message\ display\n\n
+comment1.target=void\ suggest()
+comment1.text=\nAdvances\ the\ world\ one\ step.\n\n
+comment10.target=void\ editLocation()
+comment10.text=\nEdits\ the\ contents\ of\ the\ current\ location,\ by\ displaying\ the\ constructor\nor\ method\ menu.\n\n
+comment11.target=void\ deleteLocation()
+comment11.text=\nEdits\ the\ contents\ of\ the\ current\ location,\ by\ displaying\ the\ constructor\nor\ method\ menu.\n\n
+comment2.params=occupant
+comment2.target=void\ addOccupant(T)
+comment3.target=void\ reset()
+comment3.text=\nStarts\ a\ timer\ to\ repeatedly\ carry\ out\ steps\ at\ the\ speed\ currently\nindicated\ by\ the\ speed\ slider\ up\ Depending\ on\ the\ run\ option,\ it\ will\neither\ carry\ out\ steps\ for\ some\ fixed\ number\ or\ indefinitely\nuntil\ stopped.\n\n
+comment4.target=void\ newLevel()
+comment4.text=\nStops\ any\ existing\ timer\ currently\ carrying\ out\ steps.\n\n
+comment5.target=boolean\ isRunning()
+comment6.target=void\ run()
+comment7.target=void\ makeControls()
+comment7.text=\nBuilds\ the\ panel\ with\ the\ various\ controls\ (buttons\ and\nslider).\n\n
+comment8.target=JComponent\ controlPanel()
+comment8.text=\nReturns\ the\ panel\ containing\ the\ controls.\n@return\ the\ control\ panel\n\n
+comment9.target=void\ locationClicked()
+comment9.text=\nCallback\ on\ mousePressed\ when\ editing\ a\ grid.\n\n
+numComments=12

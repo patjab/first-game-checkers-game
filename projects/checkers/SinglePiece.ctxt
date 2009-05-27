@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=SinglePiece()
+comment1.target=Location\ getLocation()
+comment10.target=boolean\ canMoveBackLeft()
+comment11.target=boolean\ canMoveBackRight()
+comment12.target=boolean\ canJumpLeft()
+comment13.target=boolean\ canJumpRight()
+comment14.target=boolean\ canJumpBackLeft()
+comment15.target=boolean\ canJumpBackRight()
+comment16.target=Board<CheckerPiece>\ getGrid()
+comment17.target=int\ getPieceType()
+comment18.target=boolean\ canMakeKing()
+comment19.target=void\ makeKing()
+comment2.params=b\ loc
+comment2.target=void\ addSelf(Board<CheckerPiece>,\ Location)
+comment3.target=void\ removeSelf()
+comment4.target=void\ actLeft()
+comment5.target=void\ actRight()
+comment6.target=void\ actBackLeft()
+comment7.target=void\ actBackRight()
+comment8.target=boolean\ canMoveLeft()
+comment9.target=boolean\ canMoveRight()
+numComments=20

@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=SingleRed()
+comment1.target=boolean\ canMoveLeft()
+comment2.target=boolean\ canMoveRight()
+comment3.target=boolean\ canJumpLeft()
+comment4.target=boolean\ canJumpRight()
+comment5.target=void\ actLeft()
+comment6.target=void\ actRight()
+comment7.target=int\ getPieceType()
+comment8.target=boolean\ canMakeKing()
+comment9.target=void\ makeKing()
+numComments=10

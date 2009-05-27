@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.params=b
+comment0.target=ComputerPlayer(Board<CheckerPiece>)
+comment1.target=Location\ randomLocation()
+comment2.target=void\ randomAction()
+numComments=3

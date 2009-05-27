@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.params=obj\ comp\ g2\ rect
+comment0.target=void\ draw(Object,\ Component,\ Graphics2D,\ Rectangle)
+comment0.text=\nDraw\ the\ given\ object.\ This\ implementation\ draws\ a\ string\ with\na\ background\ color.\ The\ background\ color\ is\ the\ value\nof\ the\ color\ property,\ or,\ if\ there\ is\ no\ such\ property\nand\ the\ object\ is\ an\ instance\ of\ Color,\ the\ object\ itself.\nThe\ string\ is\ the\ text\ property,\ or\ if\ there\ is\ no\ such\nproperty,\ the\ result\ of\ calling\ toString.\ The\ string\nis\ clipped\ to\ 8\ characters.\n@param\ obj\ object\ we\ want\ to\ draw\n@param\ comp\ component\ on\ which\ to\ draw\n@param\ g2\ drawing\ surface\n@param\ rect\ rectangle\ in\ which\ to\ draw\n\n
+comment1.params=g2\ s\ rect\ fontHeight\ color
+comment1.target=void\ paintCenteredText(Graphics2D,\ String,\ Rectangle,\ double,\ Color)
+comment1.text=\nPaint\ a\ horizontally\ and\ vertically-centered\ text\ string.\n@param\ g2\ drawing\ surface\n@param\ s\ string\ to\ draw\ (centered)\n@param\ rect\ the\ bounding\ rectangle\n@param\ fontHeight\ the\ desired\ height\ of\ the\ font.\ (The\ font\ will\ be\nshrunk\ in\ increments\ of\ sqrt(2)/2\ if\ the\ text\ is\ too\ large.)\n@param\ color\ the\ color\ in\ which\ to\ draw\ the\ text\n\n
+numComments=2

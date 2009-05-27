@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=ColorEditor()
+comment1.target=Object\ getValue()
+comment2.target=boolean\ supportsCustomEditor()
+comment3.target=Component\ getCustomEditor()
+numComments=4

@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.params=obj\ comp\ g2
+comment0.target=void\ draw(Object,\ Component,\ Graphics2D)
+comment0.text=\nDraw\ the\ given\ object.\ Subclasses\ should\ implement\ this\ method\ to\ draw\nthe\ occupant\ facing\ North\ in\ a\ cell\ of\ size\ (1,1)\ centered\ around\ (0,0)\ on\nthe\ drawing\ surface.\ (All\ scaling/rotating\ has\ been\ done\ beforehand).\n@param\ obj\ the\ occupant\ we\ want\ to\ draw\n@param\ comp\ the\ component\ on\ which\ to\ draw\n@param\ g2\ the\ graphics\ context\n\n
+comment1.params=obj\ comp\ g2\ rect
+comment1.target=void\ draw(Object,\ Component,\ Graphics2D,\ Rectangle)
+comment1.text=\nDraw\ the\ given\ object.\ Scales\ and\ rotates\ the\ coordinate\ appropriately\nthen\ invokes\ the\ simple\ draw\ method\ above\ that\ is\ only\ responsible\ for\ndrawing\ a\ unit-length\ occupant\ facing\ North.\n@param\ obj\ the\ occupant\ we\ want\ to\ draw\n@param\ comp\ the\ component\ on\ which\ to\ draw\n@param\ g2\ the\ graphics\ context\n@param\ rect\ rectangle\ in\ which\ to\ draw\n\n
+comment2.params=obj\ propertyName
+comment2.target=Object\ getProperty(Object,\ String)
+numComments=3

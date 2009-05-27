@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=KingBlack()
+comment1.target=boolean\ canMoveLeft()
+comment10.target=void\ actRight()
+comment11.target=void\ actBackLeft()
+comment12.target=void\ actBackRight()
+comment13.target=int\ getPieceType()
+comment2.target=boolean\ canMoveRight()
+comment3.target=boolean\ canMoveBackLeft()
+comment4.target=boolean\ canMoveBackRight()
+comment5.target=boolean\ canJumpLeft()
+comment6.target=boolean\ canJumpRight()
+comment7.target=boolean\ canJumpBackLeft()
+comment8.target=boolean\ canJumpBackRight()
+comment9.target=void\ actLeft()
+numComments=14

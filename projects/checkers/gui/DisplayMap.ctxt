@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.params=cl
+comment0.target=Display\ createDisplay(Class)
+comment0.text=\nAssociates\ a\ display\ object\ with\ a\ grid\ occupant\ class.\ \n@param\ the\ occupant\ class\n@return\ the\ ImageDisplay\ or\ (classname)Display\ object\ to\ display\ it,\ \nor\ null\ if\ none\ was\ found\n\n
+comment1.params=cl
+comment1.target=Display\ findDisplayFor(Class)
+comment1.text=\nFinds\ a\ display\ class\ that\ knows\ how\ to\ display\ the\ given\ object.\n@param\ obj\ the\ object\ to\ display\n\n
+comment2.params=cl\ w\ h
+comment2.target=Icon\ getIcon(Class,\ int,\ int)
+comment2.text=\nGets\ an\ icon\ to\ display\ a\ class\ in\ a\ menu\n@param\ cl\ the\ class\n@param\ w\ the\ icon\ width\n@param\ h\ the\ icon\ height\n@return\ the\ icon\n\n
+numComments=3

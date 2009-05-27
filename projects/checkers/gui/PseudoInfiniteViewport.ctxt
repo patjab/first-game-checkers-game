@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.params=parent
+comment0.target=PseudoInfiniteViewport(JScrollPane)
+comment0.text=\nConstruct\ a\ new\ PseudoInfiniteViewport\ object\ for\ the\ given\ scrollpane.\n@param\ parent\ the\ JScrollPane\ for\ which\ this\ will\ be\ the\ viewport\n\n
+comment1.params=pt
+comment1.target=void\ setViewPosition(Point)
+comment1.text=\nSets\ the\ view\ position\ (upper\ left)\ to\ a\ new\ point.\ Overridden\ from\nJViewport\ to\ do\ a\ pan,\ instead\ of\ scroll,\ on\ an\ unbounded\ view.\n@param\ pt\ the\ Point\ to\ become\ the\ upper\ left\n\n
+comment2.target=Point\ getViewPosition()
+comment2.text=\nReturns\ current\ view\ position\ (upper\ left).\ Overridden\ from\ JViewport\ to\nuse\ pan\ center\ point\ for\ unbounded\ view.\n\n
+comment3.target=Dimension\ getViewSize()
+comment3.text=\nReturns\ current\ view\ size.\ Overridden\ from\ JViewport\ to\ use\ preferred\nvirtual\ size\ for\ unbounded\ view.\n\n
+comment4.target=Pannable\ getPannableView()
+comment5.target=boolean\ viewIsUnbounded()
+comment6.target=Point\ getPanCenterPoint()
+numComments=7

@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.params=obj\ c\ g2\ rect
+comment0.target=void\ draw(Object,\ Component,\ Graphics2D,\ Rectangle)
+comment0.text=\nMethod\ invoked\ to\ draw\ an\ object.\n@param\ obj\ object\ we\ want\ to\ draw\n@param\ comp\ component\ on\ which\ to\ draw\n@param\ g2\ drawing\ surface\n@param\ rect\ rectangle\ in\ which\ to\ draw\n\n
+numComments=1

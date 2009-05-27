@@ -1,0 +1,28 @@
+#BlueJ class context
+comment0.params=rows\ cols
+comment0.target=Board(int,\ int)
+comment0.text=\nConstructs\ an\ empty\ bounded\ grid\ with\ the\ given\ dimensions.\n(Precondition\:\ <code>rows\ >\ 0</code>\ and\ <code>cols\ >\ 0</code>.)\n@param\ rows\ number\ of\ rows\ in\ BoundedGrid\n@param\ cols\ number\ of\ columns\ in\ BoundedGrid\n\n
+comment1.target=int\ getNumRows()
+comment10.params=loc
+comment10.target=ArrayList<E>\ getNeighbors(Location)
+comment11.params=loc
+comment11.target=ArrayList<Location>\ getValidAdjacentLocations(Location)
+comment12.params=loc
+comment12.target=ArrayList<Location>\ getEmptyAdjacentLocations(Location)
+comment13.params=loc
+comment13.target=ArrayList<Location>\ getOccupiedAdjacentLocations(Location)
+comment14.target=String\ toString()
+comment14.text=\nCreates\ a\ string\ that\ describes\ this\ grid.\n@return\ a\ string\ with\ descriptions\ of\ all\ objects\ in\ this\ grid\ (not\nnecessarily\ in\ any\ particular\ order),\ in\ the\ format\ {loc\=obj,\ loc\=obj,\n...}\n\n
+comment2.target=int\ getNumCols()
+comment3.params=loc
+comment3.target=boolean\ isValid(Location)
+comment4.target=ArrayList<Location>\ getOccupiedLocations()
+comment5.target=ArrayList<Location>\ getRedOccupiedLocations()
+comment6.target=ArrayList<Location>\ getBlackOccupiedLocations()
+comment7.params=loc
+comment7.target=E\ get(Location)
+comment8.params=loc\ obj
+comment8.target=E\ put(Location,\ E)
+comment9.params=loc
+comment9.target=E\ remove(Location)
+numComments=15

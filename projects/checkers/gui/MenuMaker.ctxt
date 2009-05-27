@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.params=parent\ resources\ displayMap
+comment0.target=MenuMaker(WorldFrame<T>,\ ResourceBundle,\ DisplayMap)
+comment0.text=\nConstructs\ a\ menu\ maker\ for\ a\ given\ world.\n@param\ parent\ the\ frame\ in\ which\ the\ world\ is\ displayed\n@param\ resources\ the\ resource\ bundle\n@param\ displayMap\ the\ display\ map\n\n
+comment1.params=occupant\ loc
+comment1.target=JPopupMenu\ makeMethodMenu(T,\ Location)
+comment1.text=\nMakes\ a\ menu\ that\ displays\ all\ public\ methods\ of\ an\ object\n@param\ occupant\ the\ object\ whose\ methods\ should\ be\ displayed\n@param\ loc\ the\ location\ of\ the\ occupant\n@return\ the\ menu\ to\ pop\ up\n\n
+comment2.params=classes\ loc
+comment2.target=JPopupMenu\ makeConstructorMenu(Collection<Class>,\ Location)
+comment2.text=\nMakes\ a\ menu\ that\ displays\ all\ public\ constructors\ of\ a\ collection\ of\nclasses.\n@param\ classes\ the\ classes\ whose\ constructors\ should\ be\ displayed\n@param\ loc\ the\ location\ of\ the\ occupant\ to\ be\ constructed\n@return\ the\ menu\ to\ pop\ up\n\n
+comment3.params=menu\ classes
+comment3.target=void\ addConstructors(JMenu,\ Collection<Class>)
+comment3.text=\nAdds\ menu\ items\ that\ call\ all\ public\ constructors\ of\ a\ collection\ of\nclasses\ to\ a\ menu\n@param\ menu\ the\ menu\ to\ which\ the\ items\ should\ be\ added\n@param\ classes\ the\ collection\ of\ classes\n\n
+comment4.target=Method[]\ getMethods()
+numComments=5
